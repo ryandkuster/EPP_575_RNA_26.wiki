@@ -26,7 +26,7 @@ Send the following to rkuster@utk.edu by the end of the day. If you have encount
 
 Thinking about the data you work with (or plan to work with) in your research, pick three commands or concepts (e.g. for-loops, bash scripts) from the command line materials we’ve covered so far. How might you use these commands to summarize your data or work with your data?
 
-Based on the “Qalba_4.3.0.HapA.genes.Chr01.gff3” file in `EPP_575_RNA_25/data/oak_examples`, the third column is the `type` of feature. Count the number of rows where this field is equal to “exon”. There are multiple ways of doing this, so think about how to isolate only the information you want.
+Based on the “Qalba_4.3.0.HapA.genes.Chr01.gff3” file in `EPP_575_RNA_26/data/oak_examples`, the third column is the `type` of feature. Count the number of rows where this field is equal to “exon”. There are multiple ways of doing this, so think about how to isolate only the information you want.
 
 
 

@@ -14,7 +14,7 @@
 |10:20   |[scRNA-Seq](https://docs.google.com/presentation/d/1pUXeAvQzic1y2is36cqr4XFFOs0Jd2bMLSiW70AFXWY/edit?usp=sharing)|                                    |Trevor        |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |                |
-|10:50   | [Gene Ontology](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?usp=share_link&ouid=104985075931094556444&rtpof=true&sd=true) |[Lab 07: GO lab](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/data/R_materials/gene_ontology.R)|Ryan|
+|10:50   | [Gene Ontology](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?usp=share_link&ouid=104985075931094556444&rtpof=true&sd=true) |[Lab 07: GO lab](https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/data/R_materials/gene_ontology.R)|Ryan|
 |11:00   |                           |                                    |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |

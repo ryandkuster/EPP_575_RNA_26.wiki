@@ -29,7 +29,7 @@ mkdir command_line_practice
 cd command_line_practice
 wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip
 unzip shell-lesson-data.zip
-git clone https://github.com/ryandkuster/EPP_575_RNA_25.git
+git clone https://github.com/ryandkuster/EPP_575_RNA_26.git
 ```
 
 # Nifty way to view directory structure:

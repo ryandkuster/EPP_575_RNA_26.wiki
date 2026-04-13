@@ -1,8 +1,8 @@
 # Setup
 
-Before you begin, you should already have the R packages installed, but if not please follow the install guide for the relevant packages [here](https://github.com/ryandkuster/EPP_575_RNA_25/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
+Before you begin, you should already have the R packages installed, but if not please follow the install guide for the relevant packages [here](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
 
-The R script ([salmon_deseq.R](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/data/R_materials/salmon_deseq.R)) for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA_25/tree/main/data/R_materials), and you might already have it downloaded from our previous exercises.
+The R script ([salmon_deseq.R](https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/data/R_materials/salmon_deseq.R)) for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA_26/tree/main/data/R_materials), and you might already have it downloaded from our previous exercises.
 
 If you don't already have the github data downloaded:
 
@@ -49,20 +49,20 @@ BiocManager::install("DEGreport")
 library(DEGreport)
 
 # create a workding directory
-setwd("/Users/ryankuster/Documents/github/EPP_575_RNA_25/data/salmon_output")
+setwd("/Users/ryankuster/Documents/github/EPP_575_RNA_26/data/salmon_output")
 
 # give the full path to the "salmon_results" (it should end in "salmon_results"
-salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_25/data/salmon_output"
+salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_26/data/salmon_output"
 
 # load the gff3 file, then create a transcript database/dataframe for use with deseq
-txdb <- makeTxDbFromGFF("/Users/ryankuster/Downloads/EPP_575_RNA_25/IGV/genomic_modified.gff")
+txdb <- makeTxDbFromGFF("/Users/ryankuster/Downloads/EPP_575_RNA_26/IGV/genomic_modified.gff")
 keytypes(txdb)
 k <- keys(txdb, keytype = "CDSNAME")
 str(k)
 
 txdf = AnnotationDbi::select(txdb, k, "GENEID", "CDSNAME")
 
-samples <- read_csv("/Users/ryankuster/Downloads/EPP_575_RNA_25/DESEQ/salmon_output/salmon_data.csv")
+samples <- read_csv("/Users/ryankuster/Downloads/EPP_575_RNA_26/DESEQ/salmon_output/salmon_data.csv")
 Qfiles <- file.path(salmon_dir, samples$quant_file)
 
 # this step imports the count data from salmon
