@@ -1,0 +1,33 @@
+## Agenda
+
+[Syllabus](https://github.com/ryandkuster/EPP_575_RNA_25/blob/main/docs/EPP_575_RNA_25_Syllabus.pdf)
+
+[Day 1 recording](https://drive.google.com/file/d/1tFrn_8xGDWysTtSBuLoWKPhzkcVJ-AZ2/view?usp=share_link)  
+
+|**Time**|**Lecture**                |**Lab**                             |**Instructor**|
+|:-      |:-                         |:-                                  |:-            |
+|9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/157Z3zVD1EF-x3JUMmNxTILcETuK1Ad95kmmTYIF9Q6U/edit?usp=share_link)|                                    |Ryan|
+|9:10    |                           |                                    |              |
+|9:20    |                           |                                    |              |
+|9:30    |[[01 Introducting the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
+|9:40    |                           |                                    |              |
+|9:50    |[[02 Navigating Files and Directories]]|[SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)| Patrick |
+|10:00   |                           |                                    |              |
+|10:10   | 10 minute break           | :coffee:                           |              |
+|10:20   |                           |                                    |              |
+|10:30   |[[03 Working with Files and Directories]]|[SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)| Patrick |
+|10:40   |                           |                                    |              |
+|10:50   |                           |                                    |              |
+|11:00   |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)| Patrick |
+|11:10   |                           |                                    |              |
+|11:20   | File formats overview     |                                    |              |
+
+## Day 1 Assignment:
+
+Send the following to rkuster@utk.edu by the end of the day. Please answer all parts of the questions and keep in the same order as written below.
+
+1. From the `EPP_575_RNA_25/data/practice_data` directory, get the length (number of lines) for each of the files with `_subset` in the name. Write this output to a file called subset_lengths.txt.
+2. Provide the command that would achieve the above.
+3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, does the header line end up at the beginning or the end of the file?
+4. Based on the file suffices ".fastq", ".fna", and ".gff3", what kind of information do you expect to find in these files?
+5. What is the most useful thing you learned today? Why?
