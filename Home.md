@@ -1,17 +1,19 @@
-## Welcome to the EPP_575_RNA wiki!
+## Welcome to the EPP 575 wiki!
 
 Course syllabus and content will be posted here as the course progresses. Be sure to check back soon!
 
 ### Agenda
 
-- 💻 [[Day 1]] - Wednesday, May 28
-- 💻 [[Day 2]] - Thursday, May 29
-- 🌱 [[Day 3]] - Friday, May 30
-- 🌱 [[Day 4]] - Monday, June 2
-- 🌱 [[Day 5]] - Tuesday, June 3
+- 💻 [[Day 1]] - Wednesday, June 3
+- 💻 [[Day 2]] - Thursday, June 4
+- 🧬 [[Day 3]] - Friday, June 5
+- 🧬 [[Day 4]] - Monday, June 8
+- 🧬 [[Day 5]] - Tuesday, June 9
+- 🧬 [[Day 6]] - Friday, June 10
+
 
 💻 - intro to command line  
-🌱 - intro to RNASeq
+🧬 - intro to RNASeq
 
 ### Before the workshop begins, please check out:
 
