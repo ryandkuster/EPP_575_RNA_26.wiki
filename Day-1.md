@@ -9,7 +9,7 @@
 |9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/157Z3zVD1EF-x3JUMmNxTILcETuK1Ad95kmmTYIF9Q6U/edit?usp=share_link)|                                    |Ryan|
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
-|9:30    |[[01 Introducting the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
+|9:30    |[[01 Introducing the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
 |9:40    |                           |                                    |              |
 |9:50    |[[02 Navigating Files and Directories]]|[SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)| Patrick |
 |10:00   |                           |                                    |              |

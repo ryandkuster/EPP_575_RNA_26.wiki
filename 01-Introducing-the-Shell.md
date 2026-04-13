@@ -2,32 +2,40 @@
 
 ## A quick introduction to the workshop along with many things Linux / Shell / Computational
 
-Feel free to follow along with the lecture slides at [this link]().
+## Getting started with command line:
 
-[Link to pdf of the presentation]()
+Let's begin by making sure everyone has a working terminal instance.
 
+Use Open OnDemand:
+
+https://login2.isaac.utk.edu/pun/sys/dashboard
 
 ## Setting up your directory for this course
 
-A few of these commands jump ahead a bit, but don't worry, we'll be going over all of these commands in depth soon! For now, we'll change to a premade directory for this workshop:
+It's jumping ahead a bit to some later commands, but don't worry, we'll be going over all of these commands in depth soon! For now, we'll change to a directory of our choice for this workshop. If you're not sure where to store things, your $HOME directory is a fine place for now.
 
+You can get to your home directory by typing any of the following:
+
+```bash
+cd
+cd ~
+cd $HOME
 ```
-cd <directory of your choice>
-```
-⚠️ Whenever you see the "<word>" syntax, it's implied that you'll type something in place of "<word>", in this case, you type the path where you want to save your practice exercises using no "<>" characters (e.g.; for <directory of your choice>, one might type /Users/janedoe or ~ or $HOME ). If you're unsure, just type `cd` and save the exercises in your home directory (they're not big).
 
 ...then download and unzip the dataset we'll be using for this workshop:
 
-```
+```bash
+mkdir command_line_practice
+cd command_line_practice
 wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip
-unzip shell-lesson-data.zip 
+unzip shell-lesson-data.zip
+git clone https://github.com/ryandkuster/EPP_575_RNA_26.git
 ```
 
-## Logging in to ISAAC-NG (optional, for now):
+# Nifty way to view directory structure:
 
-If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/ryandkuster/EPP_575_RNA/wiki/Getting-started-with-UTIA-Computing-Resources).
-
-From your terminal, use the command *ssh* to connect to the Sphinx server:
-```
-ssh <your_netid>@login.isaac.utk.edu
+```bash
+cp /lustre/isaac24/proj/UTK0386/src/scripts/tree.sh ~
+cd
+bash ~/tree.sh command_line_practice/ 3
 ```

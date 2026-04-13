@@ -8,12 +8,13 @@
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Day-3">Day 3</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Day-4">Day 4</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Day-5">Day 5</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Day-6">Day 6</a></li>
   </ul>
 </details>
 <details>
   <summary>Labs : Command Line</summary>
   <ul>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/01-Introducting-the-Shell">01 - Introducing the Shell</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/01-Introducing-the-Shell">01 - Introducing the Shell</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/02-Navigating-Files-and-Directories">02 - Navigating Files and Directories</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/03-Working-with-Files-and-Directories">03 - Working with Files and Directories</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/04-Pipes-and-Filters">04 - Pipes and Filters</a></li>
