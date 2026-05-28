@@ -9,12 +9,12 @@
 |9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        |Ryan          |
 |9:30    |[Library prep and trimming](https://docs.google.com/presentation/d/1joMwoNshzP4FeG3PKBds2gQ8cnaCEMKTGQDsASxx1Do/edit?slide=id.p16#slide=id.p16) |                                    |Holly           |
 |9:40    |                           |                                    |              |
-|9:50    |                           |[[Lab 02: QC]]                      |Allyson           |
+|9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
 |10:30   |                           |                                    |              |
-|10:40   |                           |[[Lab 03: Mapping with STAR]]       |Allyson           |
+|10:40   |                           |[[Lab 03: Mapping with STAR]]       | Ryan           |
 |10:50   |                           |                                    |              |
 |11:00   |                           |[[Lab 04: IGV]]                     |Ryan          |
 |11:10   |                           |                                    |              |
