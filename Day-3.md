@@ -6,8 +6,8 @@
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |catch up                   |                                    |              |
 |9:10    |[Introduce dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?usp=share_link)|                                    |Ryan          |
-|9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        |Ryan          |
-|9:30    |[Library prep and trimming](https://docs.google.com/presentation/d/1joMwoNshzP4FeG3PKBds2gQ8cnaCEMKTGQDsASxx1Do/edit?slide=id.p16#slide=id.p16) |                                    |Holly           |
+|9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        | Ryan          |
+|9:30    |[Library prep and trimming](https://docs.google.com/presentation/d/1joMwoNshzP4FeG3PKBds2gQ8cnaCEMKTGQDsASxx1Do/edit?slide=id.p16#slide=id.p16) |                                    | Ryan           |
 |9:40    |                           |                                    |              |
 |9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
 |10:00   |                           |                                    |              |
