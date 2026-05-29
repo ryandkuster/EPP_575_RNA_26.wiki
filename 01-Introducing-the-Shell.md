@@ -2,7 +2,7 @@ Following the content in [Software Carpentry 1: Introducing the Shell](https://s
 
 ## Introducing the Shell
 
-### A quick introduction to the workshop along with many things Linux / Shell / Computational
+A quick introduction to the workshop along with many things Linux / Shell / Computational
 
 
 ## Getting started with command line:
