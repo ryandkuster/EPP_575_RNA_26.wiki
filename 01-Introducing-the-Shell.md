@@ -9,12 +9,19 @@ Let's begin by making sure everyone has a working terminal instance.
 Use Open OnDemand:
 
 https://login2.isaac.utk.edu/pun/sys/dashboard
+> [!NOTE]
+> _You'll need to authenticate here._
+
+Click on Open OnDemand:
 
 <img width="338" height="354" alt="Screenshot 2026-05-28 at 11 00 43 AM" src="https://github.com/user-attachments/assets/8f2cd22b-7af7-4427-8e22-fedc899a6f16" />
 
+
+Then go to the "Clusters" menu:
+
 <img width="914" height="222" alt="Screenshot 2026-05-29 at 11 09 17 AM" src="https://github.com/user-attachments/assets/29737b20-70e8-4552-9f07-c7dbb0a301ea" />
 
-
+You now have a browser-based instance of the ISAAC-NG cluster!
 
 ## Setting up your directory for this course
 
