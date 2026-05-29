@@ -53,3 +53,5 @@ cd $RNA
 [[Most Commonly Used Commands]]
 
 [HPC Resources wiki](https://github.com/ryandkuster/HPC_resources)
+
+[[Running jobs in the background with tmux]]
