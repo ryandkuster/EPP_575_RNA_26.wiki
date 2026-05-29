@@ -15,4 +15,4 @@ Editor commands:
 - undo: press and release `esc`, then `u`
 - delete a line: `ctrl + k`
 - search: `ctrl + w`
-- go to line: `ctrl + <line number>`
+- go to line: `ctrl + _` (this will prompt what line, column to jump to)
