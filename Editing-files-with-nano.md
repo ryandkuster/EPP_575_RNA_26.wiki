@@ -2,7 +2,17 @@
 
 Nano is a great introductory text editor. Here are some common commands that will make life a bit easier when developing anything using nano.
 
+Open or create files:
+
+```bash
+nano <filename>
+```
+
+Editor commands:
 - save: `ctrl + s`
+- save as: `ctrl + o'
 - exit: `ctrl + x`
 - undo: press and release `esc`, then `u`
-- To delete a line: `ctrl + k`
+- delete a line: `ctrl + k`
+- search: `ctrl + w`
+- go to line: `ctrl + <line number>`
