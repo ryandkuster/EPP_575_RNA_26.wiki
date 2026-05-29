@@ -30,4 +30,4 @@ Send the following to rkuster@utk.edu by the end of the day. Please answer all p
 2. Provide the command that would achieve the above.
 3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, does the header line (`>CP002684.1 Arabidopsis thaliana chromosome 1 sequence`) end up at the beginning or the end of the file, or somewhere else?
 4. Based on the file suffices ".fastq", ".fna", and ".gff3", what kind of information do you expect to find in these files?
-5. What is the most useful thing you learned today? Why?
+5. Make a cheat sheet of the commands you've learned so far and share it as text/image. Be sure to include multiple flags/options for each command. We'll keep adding to this as we go, so be sure to keep this cheat sheet handy.
