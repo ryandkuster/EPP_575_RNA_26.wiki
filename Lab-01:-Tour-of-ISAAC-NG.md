@@ -66,7 +66,11 @@ echo 'export RNA=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
 source ~/.bashrc
 mkdir -p $RNA
 cd $RNA
+```
+> [!NOTE]
+> _Confirm that typing `pwd` returns /lustre/isaac24/proj/UTK0386/analysis/${USER}_
 
+```bash
 mkdir 01_tour
 cd 01_tour
 ```
