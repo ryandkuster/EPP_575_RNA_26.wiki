@@ -1,3 +1,6 @@
+Following the content in [Software Carpentry 4: Pipes and Filters](https://swcarpentry.github.io/shell-novice/04-pipefilter.html).
+
+
 ## Questions 
 
 1. How can I combine existing commands to produce a desired output?
