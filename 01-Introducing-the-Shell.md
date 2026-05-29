@@ -24,9 +24,22 @@ Then go to the "Clusters" menu:
 
 You now have a browser-based instance of the ISAAC-NG cluster!
 
+## Welcome to the shell!
+
+When you first login, you should see your username `@` login1/2, followed by a dollar sign. This is the prompt, where you'll type all of your commands. By default, we start out in our "home" directory every time. This is at `/nfs/home/$USER`, where $USER is your netid.
+
+
+<img width="242" height="36" alt="Screenshot 2026-05-29 at 11 19 26 AM" src="https://github.com/user-attachments/assets/a935e8de-7249-4e5a-b1eb-fd18c5e317f5" />
+
+Let's try out our very first command, `ls`! The `ls` command lists all the visible files in your current directory (which right now is our home directory).
+
+```bash
+ls
+```
+
 ## Setting up your directory for this course
 
-It's jumping ahead a bit to some later commands, but don't worry, we'll be going over all of these commands in depth soon! For now, we'll change to a directory of our choice for this workshop. If you're not sure where to store things, your $HOME directory is a fine place for now.
+This step requires jumping ahead a bit to later commands, but don't worry, we'll be going over *all* of these commands in depth soon! For now, we'll change to a directory of our choice for this workshop. If you're not sure where to store things, your $HOME directory is a fine place for now.
 
 You can get to your home directory by typing any of the following:
 
