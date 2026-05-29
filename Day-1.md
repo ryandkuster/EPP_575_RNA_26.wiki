@@ -28,6 +28,6 @@ Send the following to rkuster@utk.edu by the end of the day. Please answer all p
 
 1. From the `EPP_575_RNA_26/data/practice_data` directory, get the length (number of lines) for each of the files with `_subset` in the name. Write this output to a file called subset_lengths.txt.
 2. Provide the command that would achieve the above.
-3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, does the header line end up at the beginning or the end of the file?
+3. If you run `sort` on the file `GCA_000001735.2_subset.fna`, does the header line (`>CP002684.1 Arabidopsis thaliana chromosome 1 sequence`) end up at the beginning or the end of the file, or somewhere else?
 4. Based on the file suffices ".fastq", ".fna", and ".gff3", what kind of information do you expect to find in these files?
 5. What is the most useful thing you learned today? Why?
