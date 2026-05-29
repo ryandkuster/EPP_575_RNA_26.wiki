@@ -4,7 +4,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    | Catch-up                  |                                    |              |
+|9:00    | (https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)                  |                                    |              |
 |9:10    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
 |9:20    |                           |                                    |              |
 |9:30    |                           |                                    |              |
