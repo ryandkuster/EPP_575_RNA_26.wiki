@@ -13,9 +13,10 @@
 |10:00   | [[06 Shell Scripts]]      |[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
-|10:30   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
+|10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
+|11:00   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
