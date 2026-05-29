@@ -10,6 +10,10 @@ Use Open OnDemand:
 
 https://login2.isaac.utk.edu/pun/sys/dashboard
 
+<img width="338" height="354" alt="Screenshot 2026-05-28 at 11 00 43 AM" src="https://github.com/user-attachments/assets/8f2cd22b-7af7-4427-8e22-fedc899a6f16" />
+
+
+
 ## Setting up your directory for this course
 
 It's jumping ahead a bit to some later commands, but don't worry, we'll be going over all of these commands in depth soon! For now, we'll change to a directory of our choice for this workshop. If you're not sure where to store things, your $HOME directory is a fine place for now.
