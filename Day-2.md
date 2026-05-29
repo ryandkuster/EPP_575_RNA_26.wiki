@@ -16,7 +16,6 @@
 |10:30   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
-|11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
