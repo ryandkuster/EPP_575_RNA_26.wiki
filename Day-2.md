@@ -18,7 +18,7 @@
 |10:50   |                           |                                    |              |
 |11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
 |11:10   |                           |                                    |              |
-|11:20   |[File formats in depth](https://docs.google.com/presentation/d/1zbhbaskPxgIyXbq7PCszOby9Ml9zCo9ys9NX4waXMnE/edit?usp=share_link) |                                    |Ryan|
+|11:20   | |                                    ||
 
 ## Day 2 Assignment:
 
