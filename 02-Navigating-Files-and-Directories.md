@@ -1,5 +1,7 @@
 ## Navigating Files and Directories
 
+Following the content in [Software Carpentry 2: Navigating Files and Directories](https://swcarpentry.github.io/shell-novice/02-filedir.html).
+
 The part of the operating system responsible for managing files and directories is called the file system. It organizes our data into files, which hold information, and directories (also called ‘folders’), which hold files or other directories.
 
 Let's investigate some directories and files on our personal computers. Open up your terminal and run the command `pwd` (aka 'print working directory'). 
