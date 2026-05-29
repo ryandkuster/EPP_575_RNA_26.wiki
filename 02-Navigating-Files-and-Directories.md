@@ -113,6 +113,8 @@ We see that this directory contains a bunch of text files, many of which are sam
 
 ## Cheat sheet of all commands:
 
+This cheat sheet summarizes the Bash commands and command patterns shown in Software Carpentry’s **“Navigating Files and Directories”** lesson.[doc1]
+
 > Source: https://swcarpentry.github.io/shell-novice/02-filedir.html [doc1]
 > 
 > Scope: commands and shell patterns demonstrated on the page, including a few examples that are intentionally invalid or illustrative.[doc1]
