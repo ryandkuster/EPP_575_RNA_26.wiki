@@ -2,6 +2,7 @@
 
 ## A quick introduction to the workshop along with many things Linux / Shell / Computational
 
+Following the content in [Software Carpentry 1: Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
 ## Getting started with command line:
 
 Let's begin by making sure everyone has a working terminal instance.
