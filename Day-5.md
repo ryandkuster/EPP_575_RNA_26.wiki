@@ -9,6 +9,7 @@
 |9:20    |                           |[[Lab 06: DESeq2]]                 |Ryan|
 |9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
+|9:50    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |[scRNA-Seq](https://docs.google.com/presentation/d/1pUXeAvQzic1y2is36cqr4XFFOs0Jd2bMLSiW70AFXWY/edit?usp=sharing)|                                    |Trevor        |
