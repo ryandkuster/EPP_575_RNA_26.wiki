@@ -113,7 +113,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 
 ## Cheat sheet of all commands:
 
-## Core commands
+### Core commands
 
 | Command | What it does | Notes |
 |---|---|---|
@@ -124,7 +124,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `clear` | Clears the terminal screen. | The lesson mentions using `clear` to reduce clutter. |
 | `clear -x` | Clears the terminal while preserving scrollback in some Bash configurations. | This was included in the earlier version; behavior can vary by terminal. |
 
-## Help and documentation commands
+### Help and documentation commands
 
 | Command | What it does | Notes |
 |---|---|---|
@@ -132,7 +132,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `man ls` | Opens the manual page for `ls`. | Commonly available on Linux and macOS. |
 | `help cd` | Shows help for the Bash built-in `cd` command. | Useful because `cd` is a shell built-in. |
 
-## `ls` options and examples from the lesson
+### `ls` options and examples from the lesson
 
 | Command | What it does | Notes |
 |---|---|---|
@@ -150,9 +150,8 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `ls -r -F` | Lists items in reverse order with classification markers. | Used in a challenge example. |
 | `ls -r -F /Users/backup` | Same as above, but using an absolute path. | Also used in a challenge example. |
 | `ls -F /` | Lists the root directory with classification markers. | Used to explain command syntax. |
-| `ls -j` | Demonstrates what happens when you use an unsupported option. | Intentionally invalid example from the lesson. |
 
-## Listing specific locations
+### Listing specific locations
 
 | Command | What it does | Notes |
 |---|---|---|
@@ -161,7 +160,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `ls north-pacific-gyre/` | Lists the contents of `north-pacific-gyre/`. | Shown after tab completion. |
 | `ls north-pacific-gyre/2012-07-03/` | Lists the contents of that nested directory. | Used in the tab-completion section. |
 
-## `cd` examples and path shortcuts
+### `cd` examples and path shortcuts
 
 | Command | What it does | Notes |
 |---|---|---|
@@ -174,7 +173,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `cd ../..` | Moves up two directory levels. | Appears in a challenge question. |
 | `cd ~` | Moves to the current user’s home directory. | Accepted as correct in the challenge question. |
 
-## Special path symbols used in the lesson
+### Special path symbols used in the lesson
 
 | Symbol / Pattern | Meaning | Notes |
 |---|---|---|
@@ -184,7 +183,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `~` | The current user’s home directory. | Only works at the start of a path. |
 | `-` | The previous working directory when used with `cd -`. | Useful for toggling between two locations. |
 
-## General command syntax examples
+### General command syntax examples
 
 | Pattern | Meaning | Example |
 |---|---|---|
@@ -194,7 +193,7 @@ We see that this directory contains a bunch of text files, many of which are sam
 | `command option argument` | Run a command with both an option and a target. | `ls -F /` |
 | `command multiple-options` | Combine short options in one command. | `ls -Fa` |
 
-## Quick student notes
+### Other notes
 
 | Topic | Reminder |
 |---|---|
