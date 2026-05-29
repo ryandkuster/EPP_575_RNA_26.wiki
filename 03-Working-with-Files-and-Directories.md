@@ -1,6 +1,6 @@
-## Working with Files and Directories
-
 Following the content in [Software Carpentry 3: Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create.html).
+
+## Working with Files and Directories
 
 We now know how to explore files and directories, but how do we create them in the first place?
 
