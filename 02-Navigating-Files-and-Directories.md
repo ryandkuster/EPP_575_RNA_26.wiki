@@ -39,7 +39,7 @@ ls --help
 ```
 man ls
 ```
-3. Google!
+3. Google or AI! (most AI tools are decent to excellent at common bash commands)
 
 You can use `ls` to print a directory's contents without toggling into it. Let's say we want to view the contents of `Desktop`:
 
