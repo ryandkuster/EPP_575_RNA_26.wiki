@@ -54,4 +54,6 @@ cd $RNA
 
 [HPC Resources wiki](https://github.com/ryandkuster/HPC_resources)
 
+[[Editing files with nano]]
+
 [[Running jobs in the background with tmux]]
