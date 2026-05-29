@@ -4,7 +4,7 @@ You'll need to first [request an ISAAC-NG account through HPSC](https://portal.a
 ## Get a shell via your browser (highly recommended)
 * Use the Open OnDemand shell via the [OIT HPSC page](https://oit.utk.edu/hpsc/)
 
-## Get a shell on your laptop
+## Get a shell on your laptop (optional)
 * If you have an Apple
   * You have a [built in terminal called Terminal](https://support.apple.com/guide/terminal/welcome/mac)
 * If you have Windows 10
