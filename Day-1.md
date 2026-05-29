@@ -18,7 +18,7 @@
 |10:30   |[[03 Working with Files and Directories]]|[SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)| Ryan |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
-|11:00   |[File formats in depth](https://docs.google.com/presentation/d/1zbhbaskPxgIyXbq7PCszOby9Ml9zCo9ys9NX4waXMnE/edit?usp=share_link)[04 Pipes and Filters]| Ryan |
+|11:00   |[File formats in depth](https://docs.google.com/presentation/d/1zbhbaskPxgIyXbq7PCszOby9Ml9zCo9ys9NX4waXMnE/edit?usp=share_link)|| Ryan |
 |11:10   |                           |                                    |              |
 |11:20   | File formats overview     |                                    |              |
 
