@@ -4,21 +4,21 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    | (https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Ryan|
-|9:10    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
+|9:00    |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Ryan|
+|9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
-|9:30    |                           |                                    |              |
-|9:40    | [[06 Shell Scripts]]      |[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
+|9:30    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
+|9:40    |                           |                                    |              |
 |9:50    |                           |                                    |              |
-|10:00   |                           |                                    |              |
+|10:00   | [[06 Shell Scripts]]      |[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
-|10:30   |                           |                                    |              |
+|10:20   |                           |                                    |              |
+|10:30   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
 |11:00   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
 |11:10   |                           |                                    |              |
-|11:20   | |                                    ||
+|11:20   |                           |                                    |              |
 
 ## Day 2 Assignment:
 
