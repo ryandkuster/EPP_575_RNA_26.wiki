@@ -1,4 +1,6 @@
-# Before performing RNA-Seq exercises, you'll need the following software and packages on your device
+# If you'd like to perform RNA-Seq R analyses on your own device, you'll need the following software and packages on your device
+
+**Note**: You can use Open OnDemand RStudio to bypass installation if you'd like.
 
 ## Get base R
 https://mirrors.nics.utk.edu/cran/
