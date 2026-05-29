@@ -1,5 +1,7 @@
 ## Working with Files and Directories
 
+Following the content in [Software Carpentry 3: Working with Files and Directories](https://swcarpentry.github.io/shell-novice/03-create.html).
+
 We now know how to explore files and directories, but how do we create them in the first place?
 
 In this lesson, we will learn about creating and moving files and directories, using the `exercise-data/writing` directory as an example.
