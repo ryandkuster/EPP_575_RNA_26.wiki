@@ -1,8 +1,9 @@
-# Introducing the Shell
-
-## A quick introduction to the workshop along with many things Linux / Shell / Computational
-
 Following the content in [Software Carpentry 1: Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro.html).
+
+## Introducing the Shell
+
+### A quick introduction to the workshop along with many things Linux / Shell / Computational
+
 
 ## Getting started with command line:
 
