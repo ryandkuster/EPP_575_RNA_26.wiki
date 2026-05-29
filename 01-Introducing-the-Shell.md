@@ -45,7 +45,7 @@ unzip shell-lesson-data.zip
 git clone https://github.com/ryandkuster/EPP_575_RNA_26.git
 ```
 
-# Nifty way to view directory structure:
+# Nifty way to view directory structure using the `tree` command:
 
 ```bash
 cp /lustre/isaac24/proj/UTK0386/src/scripts/tree.sh ~
