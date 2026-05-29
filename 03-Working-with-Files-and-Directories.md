@@ -37,6 +37,8 @@ cd ../thesis
 nano draft.txt
 ```
 
+[[Editing files with nano]]
+
 Write the following lines of text in `draft.txt`:
 ```
 It's not "publish or perish" anymore,
