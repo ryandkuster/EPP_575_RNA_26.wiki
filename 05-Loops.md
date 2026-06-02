@@ -37,3 +37,5 @@ for number in 1 2 4 8 16 ; do
     echo $number
 done
 ```
+
+**
