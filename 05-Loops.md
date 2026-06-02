@@ -1,5 +1,5 @@
 
-[Loops](https://swcarpentry.github.io/shell-novice/05-loop.html)
+Following the content in [Software Carpentry 5: Loops](https://swcarpentry.github.io/shell-novice/05-loop.html)
 
 ## Purpose of a for loop
 
