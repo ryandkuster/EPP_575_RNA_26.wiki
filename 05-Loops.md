@@ -14,11 +14,26 @@ A natural way of developing a for loop:
 
 Every for loop has this general structure:
 ```bash
-for <variable> in <collection> ; do
-    <commands> $<variable>
+for <variable_name> in <collection> ; do
+    <commands> $<variable_name>
 done
 ```
 
-Note that the `variable` name above is completely arbitrary; however, it is good to avoid using variable names used by your current environment. How can you tell if a variable name you're considering applies? You can try `echo $variable` and see if it's a system variable or not.
+Note that the `variable_name` above is completely arbitrary; however, it is good to avoid using variable names used by your current environment. How can you tell if a variable name you're considering applies? You can try `echo $variable` and see if it's a system variable or not.
 
-Also note that when you actually call the variable (use it as a positional argument in a command), you must prefix it with a dollar sign symbol.
+Also, note that when you actually call the variable (use it as a positional argument in a command), you must prefix it with a dollar sign symbol.
+
+
+### Defining the collection to iterate
+
+There are numerous ways to narrow down a collection of elements to iterate over in a for loop. This is daunting at first, but it allows a lot of creativity.
+
+**List the elements manually**
+
+There may be times where you only need a small set of elements and you can just type them out. After you type the `in` part of the loop, there's no limit to the number of elements you can add, as long as they're separated by a space.
+
+```bash
+for number in 1 2 4 8 16 ; do
+    echo $number
+done
+```
