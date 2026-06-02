@@ -6,7 +6,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/157Z3zVD1EF-x3JUMmNxTILcETuK1Ad95kmmTYIF9Q6U/edit?usp=share_link)|                                    |Ryan|
+|9:00    |[Introduction and Syllabus](https://docs.google.com/presentation/d/157Z3zVD1EF-x3JUMmNxTILcETuK1Ad95kmmTYIF9Q6U/edit?usp=share_link)|(https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/docs/EPP_575_RNA_26_Syllabus.pdf)[Syllabus]|Ryan|
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
 |9:30    |[[01 Introducing the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
