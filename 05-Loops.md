@@ -38,4 +38,27 @@ for number in 1 2 4 8 16 ; do
 done
 ```
 
-**
+**Use wildcards to subset files in your loop**
+
+Realistically, we'll be working with directories full of files we want to process. If the files we want to apply commands to can be narrowed down using wildcards, we can iterate over them with ease.
+
+```bash
+for fasta in *.fasta ; do
+    echo $fasta
+done
+```
+
+## Getting creative
+
+The above examples simply use the command `echo` to print the elements to the screen. We can use many commands, just remember that they will all be applied to the first file, then the second file, and so on...
+
+```bash
+for fasta in *.fasta ; do
+    echo $fasta
+    wc -l $fasta
+    ls -lh $fasta
+    cat $fasta >> combined.fasta
+done
+```
+
+In the above example, the first fasta file will have its name printed, then the number of lines will be displayed, then the file information will display, then the entire contents of the file will be written to a file called combined.fasta. These commands will then be executed for the second fasta. Once all fasta files have been iterated over, combined.fasta will be a rather large file containing all of the lines from all of the files in the for loop in one place. 
