@@ -7,7 +7,7 @@ The R script ([salmon_deseq.R](https://github.com/ryandkuster/EPP_575_RNA_26/blo
 If you don't already have the github data downloaded:
 
 ```
-git clone https://github.com/ryandkuster/EPP_575_RNA.git
+git clone https://github.com/ryandkuster/EPP_575_RNA_26.git
 ```
 
 You'll need your count file from the featureCounts step. Use Open OnDemand or `scp` to copy it to your local device:
