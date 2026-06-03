@@ -55,3 +55,5 @@ cd $RNA
 [[Editing files with nano]]
 
 [[Running jobs in the background with tmux]]
+
+[Helpful bash commands](https://github.com/ryandkuster/HPC_resources/wiki/Bash-commands-you-can't-live-without)
