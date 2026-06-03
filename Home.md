@@ -1,7 +1,5 @@
 ## Welcome to the EPP 575 wiki!
 
-Course syllabus and content will be posted here as the course progresses. Be sure to check back soon!
-
 ### Agenda
 
 - 💻 [[Day 1]] - Wednesday, June 3
