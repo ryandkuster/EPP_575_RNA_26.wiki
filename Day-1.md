@@ -2,7 +2,7 @@
 
 [Syllabus](https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/docs/EPP_575_RNA_26_Syllabus.pdf)
 
-[Day 1 recording]()  
+[Day 1 recording](https://drive.google.com/file/d/1HnDlRH4ildy61TSnBZZtzNq1ylEQXzTz/view?usp=sharing)  
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
