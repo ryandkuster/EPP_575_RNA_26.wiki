@@ -25,9 +25,14 @@
 
 Send the following to rkuster@utk.edu by the end of the day.
 
-1. Please send confirmation that you were able to successfully run fastqc (a screenshot of the output is fine). 
-2. Investigate the IGV read alignments. What is a splice junction and what do they look like in the aligned reads?
-3. Investigate the IGV coverage track across several genes (in the gff track). What trend in coverage do you see at the beggining, middle, and end of the gene's exons?
+- Investigate one set of paired end reads:
+  - How many lines?
+  - How many sequences?
+  - How long are the sequences?
+    - If the sequences vary in length, how can you tell?
+  - Bonus challenge: what is the breakdown of sequence lengths?
+- How many genes/mRNA features are present in the `/lustre/isaac24/proj/UTK0386/data/reference/genomic.gff`? Explain why these numbers are not identical.
+
 
 ## RNA-Seq benchmarking and best practices
 
