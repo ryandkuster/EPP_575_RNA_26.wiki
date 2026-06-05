@@ -24,6 +24,11 @@
 /lustre/isaac24/proj/UTK0386
 ```
 
+Open OnDemand:
+
+https://login2.isaac.utk.edu/pun/sys/dashboard
+
+
 Create a variable called `RNA' that points to your working directory for the labs:
 ```bash
 echo 'export RNA=/lustre/isaac24/proj/UTK0386/analysis/${USER}' >> ~/.bashrc
