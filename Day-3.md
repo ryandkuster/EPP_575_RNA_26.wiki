@@ -25,7 +25,7 @@
 
 Send the following to rkuster@utk.edu by the end of the day.
 
-- Investigate one set of paired end reads:
+- Investigate one set of paired end reads from the raw directory `/lustre/isaac24/proj/UTK0386/data/raw`:
   - How many lines?
   - How many sequences?
   - How long are the sequences?
