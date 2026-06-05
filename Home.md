@@ -62,3 +62,12 @@ cd $RNA
 [[Running jobs in the background with tmux]]
 
 [Helpful bash commands](https://github.com/ryandkuster/HPC_resources/wiki/Bash-commands-you-can't-live-without)
+
+
+### Modifying ~/.bashrc
+
+Add the following line to your ~/.bashrc file, save, then run `source ~/.bashrc`.
+
+```bash
+PS1='\n\[\e[95m\]${PATH_INDEX_LINE}\[\e[0m\]\n\[\e[32m\]$PWD\[\e[0m\]\n\[\e[36m\]\u@\h \[\e[39m\]\$ '
+```
