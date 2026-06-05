@@ -30,7 +30,7 @@ Send the following to rkuster@utk.edu by the end of the day.
   - How many sequences?
   - How long are the sequences?
     - If the sequences vary in length, how can you tell?
-  - Bonus challenge: what is the breakdown of sequence lengths?
+  - Bonus challenge (optional): what is the breakdown of sequence lengths?
 - How many genes/mRNA features are present in the `/lustre/isaac24/proj/UTK0386/data/reference/genomic.gff`? Explain why these numbers are not identical.
 
 
