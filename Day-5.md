@@ -34,33 +34,3 @@ plotMA(res, ylim=c(-10, 10))
 
 Send a screenshot or saved image of the original MA plot, then, adjust the alpha value to be much higher or lower and send a screenshot of the new MA plot. What changed between the two plots?
 
-## UTK Bioinformatics Resources and HPSC links
-
-OIT HPSC homepage  
-https://oit.utk.edu/hpsc
-
-Bioinformatics Computing Support | OIT HPSC  
-https://tiny.utk.edu/BCS
-
-Fundamentals of HPC for Bioinformatics workshop series  
-https://tiny.utk.edu/HPC-Bioinformatics
-
-Sign up for the UT Bioinformatics Monthly newsletter  
-https://tiny.utk.edu/BioinformaticsNewsletter
-
-Getting Help  
-Call the OIT Help Desk at [(865) 974-9900](tel:8659749900)
-
-From the OIT HPSC homepage (https://oit.utk.edu/hpsc):  
-Submit a service request
-
-Office hours  
-OIT HPSC Workshop Recordings: https://oit.utk.edu/hpsc/overview/workshop-recordings/
-
-
-## Single cell resources
-
-Single-cell best practices – https://www.sc-best-practices.org/preamble.html  
-Best practices for single-cell analysis across modalities — A review by the authors of guide above.   https://doi.org/10.1038/s41576-023-00586-w
-
-scverse tutorials – https://scverse.org/learn/
