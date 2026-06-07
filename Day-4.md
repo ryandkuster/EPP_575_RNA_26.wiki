@@ -12,9 +12,9 @@
 |9:50    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
+|10:20   |                           |[[Lab 03: Mapping with STAR]]       | Ryan           |
 |10:30   |                           |                                    |              |
-|10:40   |                           |[[Lab 03: Mapping with STAR]]       | Ryan           |
+|10:40   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
 |10:50   |                           |                                    |              |
 |11:00   |                           |[[Lab 04: IGV]]                     |Ryan          |
 |11:10   |                           |                                    |              |
