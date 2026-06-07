@@ -13,17 +13,16 @@
 |10:00   |                           |[[Lab 03: Mapping with STAR]]       | Ryan           |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
-|10:30   |                           |                                    |              |
+|11:30   |                           |[[Lab 04: IGV]]                     |Ryan          |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
-|11:00   |                           |[[Lab 04: IGV]]                     |Ryan          |
-|11:10   |                           |                                    |              |
+|11:00   |                           |                                    |              |
+|11:10    |[Counting (HTSeq and featureCounts)](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?usp=share_link)|                             |Ryan          |
 |11:20   |                           |                                    |              |
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00    |IGV catch-up               |                                    |              |
-|9:10    |[Counting (HTSeq and featureCounts)](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?usp=share_link)|                             |Ryan          |
 |9:20    |[Pseudoalignment with Salmon](https://docs.google.com/presentation/d/1YbKzIx3Uq613OEh6cOtk4VkwfN7m7vBMWcutVEweTAM/edit?usp=share_link)|                                    |Ryan          |
 |9:30    |                           |[[Lab 05: Read Counting]]           |Ryan          |
 |9:40    |                           |                                    |              |
