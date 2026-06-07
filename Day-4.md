@@ -8,8 +8,8 @@
 |9:10    |                           |                                    |              |
 |9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        | Ryan          |
 |9:30    |                           |                                    |              |
-|9:40    |                           |                                    |              |
-|9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
+|9:40    |                           |[[Lab 02: QC]]                      | Ryan           |
+|9:50    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
