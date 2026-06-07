@@ -4,6 +4,24 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
+|9:00    |[Introduce dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?usp=share_link)|                                    |Ryan          |
+|9:10    |                           |                                    |              |
+|9:20    |                           |[[Lab 01: Tour of ISAAC NG]]        | Ryan          |
+|9:30    |                           |                                    |              |
+|9:40    |                           |                                    |              |
+|9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
+|10:00   |                           |                                    |              |
+|10:10   | 10 minute break           | :coffee:                           |              |
+|10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
+|10:30   |                           |                                    |              |
+|10:40   |                           |[[Lab 03: Mapping with STAR]]       | Ryan           |
+|10:50   |                           |                                    |              |
+|11:00   |                           |[[Lab 04: IGV]]                     |Ryan          |
+|11:10   |                           |                                    |              |
+|11:20   |                           |                                    |              |
+
+|**Time**|**Lecture**                |**Lab**                             |**Instructor**|
+|:-      |:-                         |:-                                  |:-            |
 |9:00    |IGV catch-up               |                                    |              |
 |9:10    |[Counting (HTSeq and featureCounts)](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?usp=share_link)|                             |Ryan          |
 |9:20    |[Pseudoalignment with Salmon](https://docs.google.com/presentation/d/1YbKzIx3Uq613OEh6cOtk4VkwfN7m7vBMWcutVEweTAM/edit?usp=share_link)|                                    |Ryan          |
