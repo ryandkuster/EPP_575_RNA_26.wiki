@@ -61,9 +61,5 @@ Best practices for single-cell analysis across modalities — A review by the au
 scverse tutorials – https://scverse.org/learn/
 
 
-TBD
-
-## Final Assignment
-
 
 
