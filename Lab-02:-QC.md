@@ -42,10 +42,12 @@ To run fastqc on your data, run the following:
 
 ```
 mkdir fastqc_output
-fastqc -o fastqc_output -t 2 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
+fastqc -o fastqc_output -t 10 Col_0h_rep1_1.fastq.gz Col_0h_rep1_2.fastq.gz
 ```
 
-This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command from your own device, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
+Here the `-o` argument is where outputs will be saved. The `-t` is the number of threads we want to use to speed the job up. The final two `positional arguments` are the R1 and R2 fastq files.
+
+This creates an HTML file that is unable to be viewed on Terminal. Using the `scp` command from your own device, or Open OnDemand file browser, copy this file to your personal computer to open the HTML file for viewing. (Hint: you may need to use `pwd` to find the path to your file)
 
 ## Viewing server files
 
