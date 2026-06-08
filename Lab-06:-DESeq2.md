@@ -6,6 +6,15 @@ Open up the [Open OnDemand](https://login1.isaac.utk.edu/pun/sys/dashboard#) pag
 
 <img width="997" height="352" alt="Screenshot 2026-06-08 at 1 17 53 PM" src="https://github.com/user-attachments/assets/deb1946f-d41a-47c2-91eb-6fd39a2fccae" />
 
+You'll then be prompted to select the appropriate partition, qos, cpus, and memory. Go ahead and use the `short` partition and qos for now. 3G memory and 12 cpus should be appropriate.
+
+<img width="751" height="1213" alt="Screenshot 2026-06-08 at 1 20 54 PM" src="https://github.com/user-attachments/assets/c820f129-7393-4f91-a6cf-1833234d02c4" />
+
+Then scroll down and click on `Launch`.
+
+<img width="474" height="67" alt="Screenshot 2026-06-08 at 1 21 31 PM" src="https://github.com/user-attachments/assets/25640a7b-af59-41dc-81a9-294ab24161ce" />
+
+
 ## Local route (optional, but useful in the future)
 
 If you decide to run this locally on your laptop using RStudio, you need to have the R packages installed, there is an install guide to do that [here](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
