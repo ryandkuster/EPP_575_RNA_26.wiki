@@ -64,8 +64,8 @@ Wherever you end up copying the counts file, you'll need to modify the path to t
 setwd("/lustre/isaac24/proj/UTK0386/analysis/$USER/05_count")
 ```
 
-_NOTE_
-_ Replace "$USER" with your actual netid_
+> [!NOTE]
+> _Replace "$USER" with your actual netid._
 
 The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/DESeq_STAR.R or you can just copy the text from the text below and open a new Rscript in RStudio with this information.
 
