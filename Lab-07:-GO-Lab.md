@@ -16,19 +16,15 @@ library(enrichplot)
 library(ggplot2)
 library(pathview)
 library(DOSE)
+# library(gage)
+library(pathview)
+library("org.At.tair.db", character.only = TRUE)
 
 # create a workding directory
 setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
 
-BiocManager::install("org.At.tair.db", character.only = TRUE)
-BiocManager::install("gage")
-library(gage)
-library(pathview)
-library("org.At.tair.db", character.only = TRUE)
-
-# Arabidopsis Database for GO
+# confirm you've loaded up the Arabidopsis Database for GO
 keytypes(org.At.tair.db)
-
 
 ############################################################
 # import DGE data
