@@ -136,6 +136,12 @@ res <- results(dds)
 head(res)
 summary(res)
 
+# order the results by smallest padj, then largest absolute log change
+res_ord <- res[order(res$padj, -abs(res$log2FoldChange)),]
+
+# save the file
+write.csv(res_ord, file="star_featurecounts_results.csv")
+
 # get a list of the groupings (to use in contrasts if > 2 groups are in your design)
 resultsNames(dds)
 
@@ -172,7 +178,7 @@ res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
 res_sig <- res_sig[order(res_sig$padj, -abs(res_sig$log2FoldChange)),]
 
 # write the significant results to file
-write.csv(res_sig, file="featurecounts_sig_results.csv")
+write.csv(res_sig, file="star_featurecounts_sig_results.csv")
 
 # make a detailed volcano plot
 EnhancedVolcano(res, x = 'log2FoldChange',
