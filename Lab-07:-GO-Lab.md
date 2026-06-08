@@ -29,7 +29,6 @@ keytypes(org.At.tair.db)
 ############################################################
 # import DGE data
 ############################################################
-setwd("~/Downloads/EPP_575_RNA_25/DESEQ/")
 df = read.csv("star_featurecounts_results.csv", header=TRUE)
 names(df)[names(df) == "X"] <- "gene"
 df$Name <- sub("^gene-", "", df$gene)
