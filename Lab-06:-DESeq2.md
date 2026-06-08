@@ -72,14 +72,15 @@ The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/D
 ### DESeq_STAR.R file contents
 
 ```r
+# Manually tell RStudio Server where to find the pre-installed R Packages
+.libPaths(c("/lustre/isaac24/proj/UTK0386/R", .libPaths()))
+
+# Load up the packages
 library(tidyverse)
 library(tximport)
 library(GenomicFeatures)
 library(pheatmap)
 library(DESeq2)
-
-
-BiocManager::install("DEGreport")
 library(DEGreport)
 
 # create a workding directory
