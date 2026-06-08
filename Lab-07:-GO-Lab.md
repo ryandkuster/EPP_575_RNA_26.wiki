@@ -7,12 +7,18 @@ https://login1.isaac.utk.edu/pun/sys/dashboard#
 Make a new R Script and copy the following to it:
 
 ```r
+# Manually tell RStudio Server where to find the pre-installed R Packages
+.libPaths(c("/lustre/isaac24/proj/UTK0386/R"))
+
+# Load up the packages
 library(clusterProfiler)
 library(enrichplot)
 library(ggplot2)
 library(pathview)
 library(DOSE)
 
+# create a workding directory
+setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
 
 BiocManager::install("org.At.tair.db", character.only = TRUE)
 BiocManager::install("gage")
