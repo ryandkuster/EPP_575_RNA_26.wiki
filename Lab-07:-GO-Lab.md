@@ -129,6 +129,8 @@ pathview(gene.data  = gene_list,
 
 ## Useful links
 
+List of other species that can work with the gage package:
+
 https://www.genome.jp/kegg/tables/br08606.html
 
 https://www.arabidopsis.org/download/file?path=Public_Data_Releases%2FTAIR_Data_20140630%2Fgene_aliases_20140630.txt
