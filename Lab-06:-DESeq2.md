@@ -20,6 +20,8 @@ After a few moments, the resource will become available, just like our previous 
 
 ## Local route (optional, but useful in the future)
 
+If using ISAAC-NG, skip to the next section below.
+
 If you decide to run this locally on your laptop using RStudio, you need to have the R packages installed, there is an install guide to do that [here](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
 
 The R script ([salmon_deseq.R](https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/data/R_materials/salmon_deseq.R)) for this lab can be found at [this link](https://github.com/ryandkuster/EPP_575_RNA_26/tree/main/data/R_materials), and you might already have it downloaded from our previous exercises.
