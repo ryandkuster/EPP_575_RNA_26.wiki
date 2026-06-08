@@ -197,7 +197,8 @@ pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
 
 ## Go futher!
 
-Check out more information for any interesting gene patterns you find on the TAIR database.
+Check out more information for any interesting gene patterns you find on the TAIR database or uniprot.
 
 https://www.arabidopsis.org/locus?name=AT4G25480 (requires login)
+
 https://www.uniprot.org/uniprotkb/Q9M0L0/entry
