@@ -1,9 +1,12 @@
 # Setup
 
+## ISAAC-NG option (recommended)
+
 Open up the [Open OnDemand](https://login1.isaac.utk.edu/pun/sys/dashboard#) page again, then navigate to the "Interactive Apps" and click on `RStudio Server 2026`.
 
 <img width="997" height="352" alt="Screenshot 2026-06-08 at 1 17 53 PM" src="https://github.com/user-attachments/assets/deb1946f-d41a-47c2-91eb-6fd39a2fccae" />
 
+## Local route (optional, but useful in the future)
 
 If you decide to run this locally on your laptop using RStudio, you need to have the R packages installed, there is an install guide to do that [here](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Installing-relevant-R%2C-RStudio-%28posit%29%2C-and-R-packages).
 
