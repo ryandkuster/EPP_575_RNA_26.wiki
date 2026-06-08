@@ -79,9 +79,10 @@ The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/D
 library(tidyverse)
 library(tximport)
 library(GenomicFeatures)
+library(txdbmaker)
 library(pheatmap)
 library(DESeq2)
-library(DEGreport)
+#library(DEGreport)
 
 # create a workding directory
 setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
