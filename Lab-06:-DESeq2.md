@@ -47,11 +47,20 @@ if you don't have the file, you can grab it from the `completed` directory:
 scp <your_netid>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/05_count/combined.counts.txt .
 ```
 
+## RStudio setup
+
+You'll want to first open a new RScript file from the menu `File > New File > R Script`:
+
+<img width="618" height="124" alt="Screenshot 2026-06-08 at 1 25 59 PM" src="https://github.com/user-attachments/assets/2301afe8-b659-4761-8e0e-01ff2bb947d2" />
+
+
 Wherever you end up copying the counts file, you'll need to modify the path to this folder in the R script in the following line to reflect where on your computer the files are located:
 
 ```
 setwd("~/Downloads/05_counts/")
 ```
+
+
 
 The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/DESeq_STAR.R or you can just copy the text from the text below and open a new Rscript in RStudio with this information.
 
