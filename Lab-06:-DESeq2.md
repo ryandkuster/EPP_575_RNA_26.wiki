@@ -88,10 +88,10 @@ library(DESeq2)
 setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
 
 # give the full path to the "salmon_results" (it should end in "salmon_results"
-salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_26/data/salmon_output"
+#salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_26/data/salmon_output"
 
 # load the gff3 file, then create a transcript database/dataframe for use with deseq
-txdb <- makeTxDbFromGFF("/Users/ryankuster/Downloads/EPP_575_RNA_26/IGV/genomic_modified.gff")
+txdb <- makeTxDbFromGFF("genomic_modified.gff")
 keytypes(txdb)
 k <- keys(txdb, keytype = "CDSNAME")
 str(k)
