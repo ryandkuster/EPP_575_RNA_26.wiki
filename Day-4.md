@@ -27,6 +27,3 @@ Send the following to rkuster@utk.edu by the end of the day. If you have encount
 
 Pick any gene from Fig. 8D in the [study from our dataset](https://www.science.org/doi/full/10.1126/sciadv.abn7901). Using either the desktop or web-based IGV, search for this gene name and capture a screenshot showing the gene's coverage for the two RNA-Seq alignments (Col_0h and Col_3h). Note: the name may need to be searched at https://www.arabidopsis.org if it is not found from IGV search.
 
-In addition to the image, describe which sample appears to have higher coverage. Given the context of the normalization steps used by DESeq2, if two samples appear to have greatly different coverage for a single gene, this doesn't guarantee that the gene will be differentially expressed. Why not?
-
-
