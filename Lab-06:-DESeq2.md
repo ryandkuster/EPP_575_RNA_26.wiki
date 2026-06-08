@@ -82,67 +82,116 @@ library(GenomicFeatures)
 library(txdbmaker)
 library(pheatmap)
 library(DESeq2)
-#library(DEGreport)
+library(apeglm)
+library(EnhancedVolcano)
+library(ggpubr)
 
 # create a workding directory
 setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
 
-# give the full path to the "salmon_results" (it should end in "salmon_results"
-#salmon_dir <- "/Users/ryankuster/Documents/github/EPP_575_RNA_26/data/salmon_output"
 
-# load the gff3 file, then create a transcript database/dataframe for use with deseq
-txdb <- makeTxDbFromGFF("genomic_modified.gff")
-keytypes(txdb)
-k <- keys(txdb, keytype = "CDSNAME")
-str(k)
+################################################################################
+# load counts, metadata, and create deseq objects
+################################################################################
+# load the featureCounts table
+fc <- read.table("combined.counts.txt", header = TRUE, row.names = 1, comment.char = "#")
 
-txdf = AnnotationDbi::select(txdb, k, "GENEID", "CDSNAME")
+# get the sample columns only (row names are genes)
+count_matrix <- fc[, 6:ncol(fc)]
 
-samples <- read_csv("/Users/ryankuster/Downloads/EPP_575_RNA_26/DESEQ/salmon_output/salmon_data.csv")
-Qfiles <- file.path(salmon_dir, samples$quant_file)
+# clean up the column names to be more tidy
+colnames(count_matrix) <- gsub("\\.Aligned.sortedByCoord.out.bam$", "", colnames(count_matrix))
 
-# this step imports the count data from salmon
-txi <- tximport(files = Qfiles, type = "salmon", txOut = TRUE)
-head(txi$counts)
-colnames(txi$counts) <- samples$sample_id
+# load up the metadata
+samples <- read_csv("/lustre/isaac24/proj/UTK0386/data/star_data.csv")
+
+# narrow down to those samples in our featurecounts matrix
+samples <- samples[samples$sample_id %in% colnames(count_matrix), ]
 
 # convert fields to factors
-samples$treatment = factor(samples$treatment)
-samples$time = factor(samples$time)
-samples$replicate = factor(samples$replicate)
+samples$treatment <- factor(samples$treatment)
+samples$time      <- factor(samples$time)
+samples$replicate <- factor(samples$replicate)
 
-# now we convert the txi object into a deseq-formatted object
-dds <- DESeqDataSetFromTximport(txi = txi, colData = samples, design = ~ treatment + time + treatment:time)
-dds <- DESeq(dds, test="LRT", reduced = ~ treatment + time)
-dds <- dds[which(mcols(dds)$fullBetaConv),]
-res_LRT <- results(dds)
+
+# make the order of samples match the metadata
+count_matrix <- count_matrix[, samples$sample_id]
+
+# build the deseq object (usually called dds) including a simple design
+dds <- DESeqDataSetFromMatrix(countData = count_matrix, colData = samples, design = ~ time)
+
+# run deseq2 (this step does the actual normalization)
+dds <- DESeq(dds)
 
 # plot dispersion
 plotDispEsts(dds)
-vsd <- vst(dds)
-plotPCA(vsd, intgroup = c("time"))
-plotPCA(vsd, intgroup = c("replicate"))
-plotPCA(vsd, intgroup = c("treatment"))
+
 
 ################################################################################
 # summarize results
+################################################################################
+# our simple model lets us make a very simple results object
 res <- results(dds)
+
 head(res)
 summary(res)
 
-# create a contrast with lfcThreshold and alpha cutoff (first list item is condition from samples object)
-# here are contrasts we can do:
+# get a list of the groupings (to use in contrasts if > 2 groups are in your design)
+resultsNames(dds)
 
-res_treatment <- results(dds, alpha = 0.05, contrast = c("treatment", "Col", "minusEGTA"))
+
+# perform variance stabilization transformation (move data to a scale less influenced by highly expressed genes)
+vsd <- vst(dds)
+
+# plot a PCA using the vst object, color groups by time (0 vs. 3 hours)
+plotPCA(vsd, intgroup = c("time"))
+
+
+# create a contrast with alpha cutoff (first list item is condition from samples object)
 res_time <- results(dds, alpha = 0.05, contrast = c("time", "3h", "0h"))
 
-plotMA(res_treatment, ylim=c(-12,12))
+# make a MA plot of differential expression
 plotMA(res_time, ylim=c(-12,12))
 
-res_sig <- as.data.frame(res_treatment[ which(res_treatment$padj < 0.05),])
+# now create a contrast in the opposite direction
+res_time <- results(dds, alpha = 0.05, contrast = c("time", "0h", "3h"))
+
+# does the MA plot look identical?
+plotMA(res_time, ylim=c(-12,12))
+
+# run this, then click on a point on the plot, be sure to hit "Finish" in the upper right of the plot
+idx <- identify(res$baseMean, res$log2FoldChange)
+
+# now see the gene name of that point
+rownames(res)[idx]
+
+# manually filter the file down to desired padj level...
+res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
+
+# ...and sort based on log2fold values ()
 res_sig <- res_sig[order(res_sig$padj, -abs(res_sig$log2FoldChange)),]
 
-write.csv(res_sig, file="salmon_featurecounts_sig_results.csv")
+# write the significant results to file
+write.csv(res_sig, file="featurecounts_sig_results.csv")
+
+# make a detailed volcano plot
+EnhancedVolcano(res, x = 'log2FoldChange',
+                lab = row.names(res),
+                pCutoff = 1e-100,
+                FCcutoff = 2,
+                y = 'padj',)
+
+# create a plot for a single gene using the normalized counts
+plotCounts(dds, gene="gene-AT4G25480", intgroup="time")
+
+# create a heatmap using the vst object from above (top 20 genes based on log2foldChange)
+mat <- assay(vsd)[ head(order(-abs(res$log2FoldChange)), 20), ]
+mat <- mat - rowMeans(mat) 
+mat <- data.frame(mat)
+
+pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
+         cluster_cols=TRUE)
+
 ```
 
 
