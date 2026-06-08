@@ -76,14 +76,14 @@ dotplot(gsea, showCategory=10, split=".sign") + facet_grid(.~.sign)
 # optional, but useful, plots
 ridgeplot(gsea) + labs(x = "enrichment distribution")
 
-for (i in 1:5) {
-  p <- gseaplot(gsea, by = "all", title = gsea$Description[i], geneSetID = i)
-  print(p)
-}
-
-# grab a few terms and pull any relevant literature to show trends in findings
-terms <- gsea$Description[1:4]
-pmcplot(terms, 2010:2024, proportion=FALSE)
+# for (i in 1:5) {
+#   p <- gseaplot(gsea, by = "all", title = gsea$Description[i], geneSetID = i)
+#   print(p)
+# }
+# 
+# # grab a few terms and pull any relevant literature to show trends in findings
+# terms <- gsea$Description[1:4]
+# pmcplot(terms, 2010:2026, proportion=FALSE)
 
 ############################################################
 # gage approach
@@ -91,14 +91,14 @@ pmcplot(terms, 2010:2024, proportion=FALSE)
 # for many organisms, we won't be lucky enough to have a TAIR dedicated GO database
 # the gage database works for some species (supply the shorthand name below)
 
-kg.ath <- kegg.gsets(species="ath")
-kegg_df = kg.ath[["kg.sets"]]
-unique_entries <- unique(unlist(kegg_df))
-binary_matrix <- sapply(kegg_df, function(x) as.integer(unique_entries %in% x))
-result_df <- as.data.frame(binary_matrix, row.names = unique_entries)
-colnames(result_df) <- names(kegg_df)
-result_df <- tibble::rownames_to_column(result_df, var = "Name")
-merged_df <- merge(df, result_df, by="Name", all.x=TRUE)
+# kg.ath <- kegg.gsets(species="ath")
+# kegg_df = kg.ath[["kg.sets"]]
+# unique_entries <- unique(unlist(kegg_df))
+# binary_matrix <- sapply(kegg_df, function(x) as.integer(unique_entries %in% x))
+# result_df <- as.data.frame(binary_matrix, row.names = unique_entries)
+# colnames(result_df) <- names(kegg_df)
+# result_df <- tibble::rownames_to_column(result_df, var = "Name")
+# merged_df <- merge(df, result_df, by="Name", all.x=TRUE)
 
 
 ############################################################
@@ -120,9 +120,10 @@ kk <- enrichKEGG(gene,
                  pAdjustMethod="BH")
 head(kk)
 
+# let's look at the top two hits
+# green means the gene is in "ath" set, and red means it is in our enriched set
 browseKEGG(kk, 'ath04075')
 browseKEGG(kk, 'ath04626')
-
 
 # gseKEGG gene set enrichment analysis (gsea) (takes in log2FC with gene names)
 kk2 <- gseKEGG(geneList      = gene_list,
@@ -133,6 +134,7 @@ kk2 <- gseKEGG(geneList      = gene_list,
 
 summary(as.data.frame(kk2))
 dotplot(kk2, showCategory=10, split=".sign") + facet_grid(.~.sign)
+
 
 ############################################################
 # work-around for kegg ath database not importing by default
