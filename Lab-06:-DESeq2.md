@@ -14,6 +14,9 @@ Then scroll down and click on `Launch`.
 
 <img width="474" height="67" alt="Screenshot 2026-06-08 at 1 21 31 PM" src="https://github.com/user-attachments/assets/25640a7b-af59-41dc-81a9-294ab24161ce" />
 
+After a few moments, the resource will become available, just like our previous `srun` jobs. Click on `Connect to RStudio Server`:
+
+<img width="693" height="337" alt="Screenshot 2026-06-08 at 1 22 50 PM" src="https://github.com/user-attachments/assets/d9abe082-7a7e-4d9e-be37-65c406366010" />
 
 ## Local route (optional, but useful in the future)
 
