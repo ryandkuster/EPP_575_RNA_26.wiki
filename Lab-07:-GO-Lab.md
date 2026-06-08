@@ -1,6 +1,10 @@
 ## Setup
 
-Follow the steps in [[Lab 06: Deseq Lab]]
+Follow the steps in [[Lab 06: DESeq2]] to open up RStudio Server in ISAAC-NG (or locally).
+
+https://login1.isaac.utk.edu/pun/sys/dashboard#
+
+Make a new R Script and copy the following to it:
 
 ```r
 library(clusterProfiler)
