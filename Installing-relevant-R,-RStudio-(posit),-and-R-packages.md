@@ -35,7 +35,9 @@ install.packages("pheatmap")
 install.packages("RSQLite")
 install.packages("tidyverse")
 install.packages("magrittr")
+install.packages("R.utils")
 ```
+
 
 
 It is recommended to check that these installs work by attempting to load each package using library(), for example:
@@ -61,5 +63,5 @@ library(pheatmap)
 library(RSQLite)
 library(tidyverse)
 library(magrittr)
-
+library(R.utils)
 ```
