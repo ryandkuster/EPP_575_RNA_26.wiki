@@ -1,6 +1,6 @@
 ## Agenda
 
-[Day 5 recording]()
+[Day 6 recording]()
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
