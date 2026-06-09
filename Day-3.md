@@ -16,7 +16,7 @@
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
-|11:00   |                           |[[Lab 04: IGV]]                     |Ryan          |
+|11:00   |                           |                                    |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
