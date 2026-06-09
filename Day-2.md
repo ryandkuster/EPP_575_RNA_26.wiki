@@ -16,7 +16,7 @@
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
-|11:00   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
+|11:00   |                           |                                    |              |
 |11:10   |                           |                                    |              |
 |11:20   |                           |                                    |              |
 
