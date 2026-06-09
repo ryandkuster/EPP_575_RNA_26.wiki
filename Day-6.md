@@ -4,7 +4,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00    | Topics TBD / catch-up     |                                    |              |
+|9:00    | Topics TBD / catch-up     |[[Lab 08: WGCNA]]| Ryan          |
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
 |9:30    |                           |                                    |              |
