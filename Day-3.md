@@ -4,7 +4,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
-|9:00   |                           |                                    |              |
+|90:00   | [[06 Shell Scripts]] cont.|[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
 |9:30    |                           |                                    |              |
