@@ -4,6 +4,8 @@ https://bioinformaticsworkbook.org/tutorials/wgcna.html#gsc.tab=0
 
 https://rpubs.com/natmurad/WGCNA
 
+Note: each time you run these steps, you'll need to inspect the intermediate outputs to select the modules that are relevant.
+
 ## Setup
 
 Follow the steps in [[Lab 06: DESeq2]] to open up RStudio Server in ISAAC-NG (or locally).
