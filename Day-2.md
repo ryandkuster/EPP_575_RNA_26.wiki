@@ -4,6 +4,7 @@
 
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
+|9:00   |[[03 Working with Files and Directories]]|[SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)| Ryan |
 |9:00    |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Ryan|
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
