@@ -32,6 +32,6 @@
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-04:-IGV">04 - IGV</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-05:-Read-Counting">05 - Read Counting</a></li>
     <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06:-DESeq2">06 - DESeq2</a></li>
-    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/blob/main/data/R_materials/gene_ontology.R">07 - GO lab</a></li>
+    <li><a href="https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07:-GO Lab">07 - GO lab</a></li>
   </ul>
 </details>
