@@ -5,16 +5,15 @@
 |**Time**|**Lecture**                |**Lab**                             |**Instructor**|
 |:-      |:-                         |:-                                  |:-            |
 |9:00   |[[03 Working with Files and Directories]]|[SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)| Ryan |
-|9:00    |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Ryan|
 |9:10    |                           |                                    |              |
 |9:20    |                           |                                    |              |
-|9:30    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
-|9:40    |                           |                                    |              |
+|9:30    |                           |                                    |              |
+|9:40    |[04 Pipes and Filters](https://github.com/ryandkuster/EPP_575_RNA/wiki/04-Pipes-and-Filters)   |[SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)|Ryan|
 |9:50    |                           |                                    |              |
 |10:00    |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
-|10:30   |                           |                                    |              |
+|10:30    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
 |11:00   |                           |                                    |              |
