@@ -34,3 +34,5 @@ plotMA(res, ylim=c(-10, 10))
 
 Send a screenshot or saved image of the original MA plot, then, adjust the alpha value to be much higher or lower and send a screenshot of the new MA plot. What changed between the two plots?
 
+Send me your top three preferences for the datasets in [[Final Project]] you'd like to work on.
+
