@@ -1,3 +1,9 @@
+This lab borrows extensively from these excellent tutorials:
+
+https://bioinformaticsworkbook.org/tutorials/wgcna.html#gsc.tab=0
+
+https://rpubs.com/natmurad/WGCNA
+
 ## Setup
 
 Follow the steps in [[Lab 06: DESeq2]] to open up RStudio Server in ISAAC-NG (or locally).
@@ -321,12 +327,3 @@ write_delim(edge_list,
             file = "edgelist.tsv",
             delim = "\t")
 ```
-
-
-
-
-## Useful links
-
-https://bioinformaticsworkbook.org/tutorials/wgcna.html#gsc.tab=0
-
-https://rpubs.com/natmurad/WGCNA
