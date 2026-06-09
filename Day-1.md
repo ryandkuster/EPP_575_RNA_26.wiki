@@ -11,10 +11,10 @@
 |9:20    |                           |                                    |              |
 |9:30    |[[01 Introducing the Shell]]|[SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)| Ryan |
 |9:40    |                           |                                    |              |
-|9:50    |[[02 Navigating Files and Directories]]|[SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)| Ryan |
+|9:50    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |                           |                                    |              |
+|10:20    |[[02 Navigating Files and Directories]]|[SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)| Ryan |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
