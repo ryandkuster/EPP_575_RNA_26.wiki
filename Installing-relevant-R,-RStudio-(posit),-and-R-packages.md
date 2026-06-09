@@ -27,11 +27,14 @@ BiocManager::install("GO.db")
 BiocManager::install("pathview")
 BiocManager::install("tximport")
 BiocManager::install("gage")
+BiocManager::install("WGCNA", force=TRUE)
+BiocManager::install("genefilter")
 
 install.packages("ggpubr")
 install.packages("pheatmap")
 install.packages("RSQLite")
 install.packages("tidyverse")
+install.packages("magrittr")
 ```
 
 
@@ -50,9 +53,13 @@ library(GO.db)
 library(pathview)
 library(tximport)
 library(gage)
+library(WGCNA)
+library(genefilter)
 
 library(ggpubr)
 library(pheatmap)
 library(RSQLite)
 library(tidyverse)
+library(magrittr)
+
 ```
