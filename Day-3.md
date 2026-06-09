@@ -9,7 +9,7 @@
 |9:20    |                           |                                    |              |
 |9:30    |                           |                                    |              |
 |9:40    |                           |                                    |              |
-|9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
+|9:50    |                           |                                    |              |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
