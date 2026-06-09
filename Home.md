@@ -7,7 +7,7 @@
 - 🧬 [[Day 3]] - Friday, June 5
 - 🧬 [[Day 4]] - Monday, June 8
 - 🧬 [[Day 5]] - Tuesday, June 9
-- 🧬 [[Day 6]] - Friday, June 10
+- 🧬 [[Day 6]] - Wednesday, June 10
 
 
 💻 - intro to command line  
