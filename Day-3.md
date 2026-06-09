@@ -12,7 +12,7 @@
 |9:50    |                           |[[Lab 02: QC]]                      | Ryan           |
 |10:00   |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
-|10:20   |[Mapping With STAR](https://drive.google.com/file/d/1Dji5i2pXS2wxl6xoUWInyYZqVaSTnq8V/view?usp=sharing)      |                                    |Ryan           |
+|10:20   | [[07 Finding Things]]     |[SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html)| Ryan |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |[Introduction to RNA-Seq](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?usp=share_link)|                                    |Ryan          |
