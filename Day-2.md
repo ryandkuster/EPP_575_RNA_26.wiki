@@ -11,14 +11,14 @@
 |9:30    | [[05 Loops]]              |[SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)| Ryan |
 |9:40    |                           |                                    |              |
 |9:50    |                           |                                    |              |
-|10:00   | [[06 Shell Scripts]]      |[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
+|10:00    |                           |                                    |              |
 |10:10   | 10 minute break           | :coffee:                           |              |
 |10:20   |                           |                                    |              |
 |10:30   |                           |                                    |              |
 |10:40   |                           |                                    |              |
 |10:50   |                           |                                    |              |
 |11:00   |                           |                                    |              |
-|11:10   |                           |                                    |              |
+|11:10   | [[06 Shell Scripts]]      |[SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)| Ryan |
 |11:20   |                           |                                    |              |
 
 ## Day 2 Assignment:
