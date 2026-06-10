@@ -4,11 +4,11 @@ Based on Ding et al. 2022, the following comparisons will each provide support f
 
 | group A | group B (control) | Student |
 |:-|:-|:-|
-| WT 24h | WT 0h | Kalyssa   |
+| WT 24h | WT 0h |   |
 | minus_EGTA 3h | minus_EGTA 0h |   |
 | minus_EGTA 24h | minus_EGTA 0h | Ryan   |
 | nlp7-1 3h | WT 3h | Jasper   |
-| nlp7-1 24h | WT 24h |   |
+| nlp7-1 24h | WT 24h | Kalyssa  |
 | plus_EGTA 3h | minus_EGTA 3h |   |
 | plus_EGTA 24h | minus_EGTA 24h | Greetja  |
 
