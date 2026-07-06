@@ -9,7 +9,7 @@ Based on Ding et al. 2022, the following comparisons will each provide support f
 | minus_EGTA 24h | minus_EGTA 0h | Ryan   |
 | nlp7-1 3h | WT 3h | Jasper   |
 | nlp7-1 24h | WT 24h | Kalyssa  |
-| plus_EGTA 3h | minus_EGTA 3h |   |
+| plus_EGTA 3h | minus_EGTA 3h | Mahadi |
 | plus_EGTA 24h | minus_EGTA 24h | Greetja  |
 
 Raw data can be found in `/lustre/isaac24/proj/UTK0386/data/final_project`. You'll need to use the three available reps for each group when performing your analysis.
