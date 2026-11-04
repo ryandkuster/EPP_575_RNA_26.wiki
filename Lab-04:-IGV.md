@@ -7,7 +7,7 @@ cd $RNA
 mkdir -p 04_igv
 cd 04_igv
 
-ln -s /lustre/isaac24/proj/UTK0386/completed/04_igv/* .
+ln -s /lustre/isaac24/proj/UTK0505/completed/04_igv/* .
 ```
 
 https://igv.org/app/
@@ -23,8 +23,8 @@ cd $RNA
 mkdir -p 04_igv
 cd 04_igv
 ln -s ../03_mapping_star/Col_*h_rep1.Aligned.sortedByCoord.out.bam .
-ln -s /lustre/isaac24/proj/UTK0386/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
-ln -s /lustre/isaac24/proj/UTK0386/data/reference/genomic_modified.gff .
+ln -s /lustre/isaac24/proj/UTK0505/data/reference/GCA_000001735.2_TAIR10.1_genomic.fna .
+ln -s /lustre/isaac24/proj/UTK0505/data/reference/genomic_modified.gff .
 ```
 
 The following steps will limit the bam file to chromosome **CP002687.1** in Arabidopsis, then produce an index file so we can view in IGV.
@@ -56,7 +56,7 @@ This process takes only a minute or two. You will only get a message if there ar
 ⚠️ In order to catch up with our previous exercises, please go to [Open OnDemand](http://login.isaac.tennessee.edu/) or scp (secure copy) these pre-indexed files to your device:
 
 
-/lustre/isaac24/proj/UTK0386/completed/04_igv
+/lustre/isaac24/proj/UTK0505/completed/04_igv
 
 
 <img width="1115" alt="Screenshot 2025-05-23 at 9 22 38 AM" src="https://github.com/user-attachments/assets/f19134c7-3e40-4d3b-b417-194c17d472b6" />
@@ -68,13 +68,13 @@ This process takes only a minute or two. You will only get a message if there ar
   <summary>Copy files using scp</summary>
   
 ```
-scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/completed/04_igv .
 ```
 
 if this creates a port error, try:
 
 ```
-scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0386/completed/04_igv .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/completed/04_igv .
 ```
 
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
