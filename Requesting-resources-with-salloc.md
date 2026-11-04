@@ -6,7 +6,7 @@ Create a bash script called `request_salloc.sh` with the following salloc comman
 ```
 #!/bin/bash
 
-salloc --account isaac-UTK0386 \
+salloc --account isaac-UTK0505 \
        --partition=short \
        --qos=short \
        --nodes=1 \
