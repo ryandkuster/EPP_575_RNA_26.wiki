@@ -24,13 +24,13 @@
 
 Send the following to rkuster@utk.edu by the end of the day.
 
-- Investigate one set of paired end reads from the raw directory `/lustre/isaac24/proj/UTK0386/data/raw`:
+- Investigate one set of paired end reads from the raw directory `/lustre/isaac24/proj/UTK0505/data/raw`:
   - How many lines?
   - How many sequences?
   - How long are the sequences?
     - If the sequences vary in length, how can you tell?
   - Bonus challenge (optional): what is the breakdown of sequence lengths?
-- How many genes/mRNA features are present in the `/lustre/isaac24/proj/UTK0386/data/reference/genomic.gff`? Explain why these numbers are not identical.
+- How many genes/mRNA features are present in the `/lustre/isaac24/proj/UTK0505/data/reference/genomic.gff`? Explain why these numbers are not identical.
 
 
 ## RNA-Seq benchmarking and best practices
