@@ -8,7 +8,7 @@ Make a new R Script and copy the following to it:
 
 ```r
 # Manually tell RStudio Server where to find the pre-installed R Packages
-.libPaths(c("/lustre/isaac24/proj/UTK0386/R"))
+.libPaths(c("/lustre/isaac24/proj/UTK0505/R"))
 
 # Load up the packages
 library(clusterProfiler)
@@ -21,7 +21,7 @@ library(pathview)
 library("org.At.tair.db", character.only = TRUE)
 
 # create a workding directory
-setwd(paste0("/lustre/isaac24/proj/UTK0386/analysis/", Sys.getenv("USER"), "/05_count"))
+setwd(paste0("/lustre/isaac24/proj/UTK0505/analysis/", Sys.getenv("USER"), "/05_count"))
 
 # confirm you've loaded up the Arabidopsis Database for GO
 keytypes(org.At.tair.db)
