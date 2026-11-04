@@ -20,11 +20,11 @@ Aligning reads with STAR is a two-step process:
 cd $RNA
 mkdir 03_mapping_star
 cd 03_mapping_star
-ln -s /lustre/isaac24/proj/UTK0386/data/raw/*fastq.gz .
+ln -s /lustre/isaac24/proj/UTK0505/data/raw/*fastq.gz .
 
 mkdir Star_index
 cd Star_index
-ln -s /lustre/isaac24/proj/UTK0386/data/reference/* .
+ln -s /lustre/isaac24/proj/UTK0505/data/reference/* .
 cd ..
 ```
 
@@ -96,7 +96,7 @@ STAR \
 
 The BAM alignment file is binary in nature and is not readable by humans. Convert the BAM file to SAM file (human readable form) by using samtools.
 
-**You don't have to run this**, sam files are cumbersome (e.g., 19G vs 2.9G!) and redundant if you have the bams, but bams are in binary so you can't see their contents in human readable form. The `/lustre/isaac24/proj/UTK0386/completed/03_mapping_star` directory has this example done!
+**You don't have to run this**, sam files are cumbersome (e.g., 19G vs 2.9G!) and redundant if you have the bams, but bams are in binary so you can't see their contents in human readable form. The `/lustre/isaac24/proj/UTK0505/completed/03_mapping_star` directory has this example done!
 
 ```bash
 #module load samtools/1.16.1-gcc
@@ -129,7 +129,7 @@ So far, we've been relying on an interactive version of the server using `salloc
 ```
 #!/bin/bash
 #SBATCH -J starloop
-#SBATCH --account isaac-UTK0386
+#SBATCH --account isaac-UTK0505
 #SBATCH --partition=campus
 #SBATCH --qos=campus
 #SBATCH --time 0-05:00:00
