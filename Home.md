@@ -35,7 +35,7 @@ https://login2.isaac.utk.edu/pun/sys/dashboard
 
 Create a variable called `RNA' that points to your working directory for the labs:
 ```bash
-echo 'export RNA=/lustre/isaac24/proj/UTK0505/analysis/${USER}' >> ~/.bashrc
+echo 'export RNA=/lustre/isaac24/proj/UTK0505/${USER}/rna_analysis' >> ~/.bashrc
 source ~/.bashrc
 mkdir -p $RNA
 cd $RNA
