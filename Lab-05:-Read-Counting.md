@@ -15,7 +15,7 @@ Go ahead and request resources:
 
 ```bash
 cd $RNA
-bash /lustre/isaac24/proj/UTK0505/src/scripts/srun.sh
+bash /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/src/scripts/srun.sh
 ```
 
 ### 1. Prepare a counts directory
@@ -27,14 +27,14 @@ cd $RNA
 mkdir 05_count
 cd 05_count
 
-ln -s /lustre/isaac24/proj/UTK0505/completed/03_mapping_star/*bam .
-ln -s /lustre/isaac24/proj/UTK0505/data/reference/genomic_modified.gff .
+ln -s /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/completed/03_mapping_star/*bam .
+ln -s /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/reference/genomic_modified.gff .
 ```
 
 Load and run featureCounts
 ```
 module load anaconda3/2024.06
-conda activate /lustre/isaac24/proj/UTK0505/conda/featurecounts
+conda activate /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/conda/featurecounts
 
 featureCounts \
     -p \
@@ -57,14 +57,14 @@ Count all samples from STAR, how many do we have?
 
 
 ```
-ln -s /lustre/isaac24/proj/UTK0505/completed/03_mapping_star/*bam .
+ln -s /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/completed/03_mapping_star/*bam .
 ```
 
 If you managed to run all the samples, there should be 6 bams.
 
 ```
 module load anaconda3/2024.06
-conda activate /lustre/isaac24/proj/UTK0505/conda/featurecounts
+conda activate /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/conda/featurecounts
 
 featureCounts \
     -p \
@@ -106,7 +106,7 @@ HTSeq allows for highly customizable count approaches for many data types. Depen
 
 ```
 module load anaconda3/2024.06
-conda activate /lustre/isaac24/proj/UTK0505/conda/htseq
+conda activate /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/conda/htseq
 ```
 
 Make sure htseq-count is functional

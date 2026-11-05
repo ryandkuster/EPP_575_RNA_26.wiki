@@ -16,7 +16,7 @@ Make a new R Script and copy the following to it:
 
 ```r
 # Manually tell RStudio Server where to find the pre-installed R Packages
-.libPaths(c("/lustre/isaac24/proj/UTK0505/R"))
+.libPaths(c("/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/R"))
 
 library(tidyverse)
 library(magrittr)
@@ -32,10 +32,10 @@ library(txdbmaker)
 
 allowWGCNAThreads()
 
-setwd(paste0("/lustre/isaac24/proj/UTK0505/analysis/", Sys.getenv("USER"), "/05_count"))
+setwd(paste0("/lustre/isaac24/proj/UTK0505/", Sys.getenv("USER"), "rna_analysis/05_count"))
 
 # give the full path to the "salmon_results" (it should end in "salmon_results")
-salmon_dir <- "/lustre/isaac24/proj/UTK0505/data/EPP_575_RNA_26/data/salmon_output/"
+salmon_dir <- "/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/EPP_575_RNA_26/data/salmon_output/"
 
 # load the gff3 file, then create a transcript database/dataframe for use with deseq
 download.file("https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/735/GCA_000001735.2_TAIR10.1/GCA_000001735.2_TAIR10.1_genomic.gff.gz", destfile = "GCA_000001735.2_TAIR10.1_genomic.gff.gz", method = "wget")

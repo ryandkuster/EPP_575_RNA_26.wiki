@@ -10,7 +10,7 @@
 
 When multiplied by the number of students in the workshop, these files are big, and unnecessarily copying each file will use up too much storage space for our system. Rather than copying files to your directory, create a symbolic link.
 
-Navigate back to `/lustre/isaac24/proj/UTK0505/analysis/<your_username>`.
+Navigate back to `/lustre/isaac24/proj/UTK0505/<your_username>/rna_analysis`.
 
 Within this directory, create a sub-directory to hold the first step of our analysis:
 
@@ -23,7 +23,7 @@ cd 02_fastqc
 Now, run the command:
 
 ```
-ln -s /lustre/isaac24/proj/UTK0505/data/raw/*fastq.gz .
+ln -s /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/*fastq.gz .
 ```
 
 This creates a symbolic link to the fastq files; rather than creating a hard duplicate, this command creates a different type of file that points to the original file. Use `ls -lh` to see your current directory contents.
@@ -55,7 +55,7 @@ There are two common ways we can access files, Open OnDemand and scp. For now we
 
 <img width="798" alt="Screenshot 2025-05-22 at 1 20 24 PM" src="https://github.com/user-attachments/assets/8ee52e84-cff2-4c66-9870-8a50712c63eb" />
 
-Now you can navigate to the directory where you have the fastqc output (use `pwd` to see where you are). You can click on `Change Directory` and enter this path. It should be `/lustre/isaac24/proj/UTK0505/analysis/< you user name >/02_fastqc`
+Now you can navigate to the directory where you have the fastqc output (use `pwd` to see where you are). You can click on `Change Directory` and enter this path. It should be `/lustre/isaac24/proj/UTK0505/< you user name >/rna_analysis/02_fastqc`
 
 <img width="624" alt="Screenshot 2025-05-22 at 1 46 31 PM" src="https://github.com/user-attachments/assets/1a4f5268-f5ed-495d-a918-b9249abd12c4" />
 
@@ -67,7 +67,7 @@ Now download the file to your computer:
   <summary>Copy files using scp</summary>
   
 ```
-scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/analysis/<your_username>/02_fastqc/fastqc_output/*html .
+scp -r <your_username>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/<your_username>/rna_analysis/02_fastqc/fastqc_output/*html .
 ```
 ⚠️ If you're on a mac, you may receive a `no matches found` error, which means you'll need to put an escape character (`\` backslash) before wildcards (`*` asterisk) for the command to work.
 
@@ -85,7 +85,7 @@ Once you have both FastQC html files, we can run MultiQC to aggregate our result
 
 ```
 module load anaconda3/2024.06
-conda activate /lustre/isaac24/proj/UTK0505/conda/multiqc
+conda activate /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/conda/multiqc
 ```
 > [!NOTE]
 > _Using conda for the first time may require you to run `conda init`, followed by `source ~/.bashrc` to use it._

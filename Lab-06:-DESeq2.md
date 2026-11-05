@@ -34,19 +34,19 @@ git clone https://github.com/ryandkuster/EPP_575_RNA_26.git
 
 You'll need your count file from the featureCounts step. Use Open OnDemand or `scp` to copy it to your local device:
 
-/lustre/isaac24/proj/UTK0505/analysis/<your_folder>/05_count/combined.counts.txt
+/lustre/isaac24/proj/UTK0505/<your_folder>/rna_analysis/05_count/combined.counts.txt
 
 *or*
 
-/lustre/isaac24/proj/UTK0505/completed/05_counts/combined.counts.txt
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/completed/05_counts/combined.counts.txt
 
 ```
-scp <your_netid>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/analysis/<your_folder>/05_count/combined.counts.txt .
+scp <your_netid>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/<your_folder>/rna_analysis/05_count/combined.counts.txt .
 ```
 
 if you don't have the file, you can grab it from the `completed` directory:
 ```
-scp <your_netid>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/completed/05_count/combined.counts.txt .
+scp <your_netid>@dtn2.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/completed/05_count/combined.counts.txt .
 ```
 
 ## RStudio setup
@@ -61,7 +61,7 @@ Go ahead and copy the contents of the RScript below into your new R Script file.
 Wherever you end up copying the counts file, you'll need to modify the path to this folder in the R script in the following line to reflect where on your computer the files are located:
 
 ```
-setwd("/lustre/isaac24/proj/UTK0505/analysis/$USER/05_count")
+setwd("/lustre/isaac24/proj/UTK0505/$USER/rna_analysis/05_count")
 ```
 
 > [!NOTE]
@@ -73,7 +73,7 @@ The R script `DESeq_STAR.R` which can be found in EPP_575_RNA/data/R_materials/D
 
 ```r
 # Manually tell RStudio Server where to find the pre-installed R Packages
-.libPaths(c("/lustre/isaac24/proj/UTK0505/R"))
+.libPaths(c("/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/R"))
 
 # Load up the packages
 library(tidyverse)
@@ -87,7 +87,7 @@ library(EnhancedVolcano)
 library(ggpubr)
 
 # create a workding directory
-setwd(paste0("/lustre/isaac24/proj/UTK0505/analysis/", Sys.getenv("USER"), "/05_count"))
+setwd(paste0("/lustre/isaac24/proj/UTK0505/", Sys.getenv("USER"), "rna_analysis/05_count"))
 
 
 ################################################################################
@@ -103,7 +103,7 @@ count_matrix <- fc[, 6:ncol(fc)]
 colnames(count_matrix) <- gsub("\\.Aligned.sortedByCoord.out.bam$", "", colnames(count_matrix))
 
 # load up the metadata
-samples <- read_csv("/lustre/isaac24/proj/UTK0505/data/star_data.csv")
+samples <- read_csv("/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/star_data.csv")
 
 # narrow down to those samples in our featurecounts matrix
 samples <- samples[samples$sample_id %in% colnames(count_matrix), ]

@@ -28,12 +28,12 @@ ssh <your_username>@login.isaac.utk.edu
 
 ## Check the raw data
 
-All raw data will be located in `/lustre/isaac24/proj/UTK0505/data/raw`.
+All raw data will be located in `/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw`.
 
 To confirm, run:
 
 ```
-ls /lustre/isaac24/proj/UTK0505/data/raw
+ls /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw
 ```
 
 ❓ You should see a metadata.txt file and 12 gzipped fastq files. Does that mean we have 12 samples?
@@ -49,7 +49,7 @@ ls /lustre/isaac24/proj/UTK0505/data/raw
 You can also see our reference files from NCBI.
 
 ```
-ls -lh /lustre/isaac24/proj/UTK0505/data/reference
+ls -lh /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/reference
 ```
 
 Of note are the following files:
@@ -62,13 +62,13 @@ Of note are the following files:
 ## Set up analysis directory
 
 ```bash
-echo 'export RNA=/lustre/isaac24/proj/UTK0505/analysis/${USER}' >> ~/.bashrc
+echo 'export RNA=/lustre/isaac24/proj/UTK0505/${USER}/rna_analysis' >> ~/.bashrc
 source ~/.bashrc
 mkdir -p $RNA
 cd $RNA
 ```
 > [!NOTE]
-> _Confirm that typing `pwd` returns /lustre/isaac24/proj/UTK0505/analysis/${USER}_
+> _Confirm that typing `pwd` returns /lustre/isaac24/proj/UTK0505/${USER}/rna_analysis_
 
 ```bash
 mkdir 01_tour
@@ -79,7 +79,7 @@ cd 01_tour
 
 It is bad practice to run anything CPU or memory intensive on the login node, so always check your prompt! We can actually use the SLURM scheduler command `srun` to request resources, which lets us have an interactive experience instead of sending jobs to the background.
 
-There is a script called `srun.sh` located at `/lustre/isaac24/proj/UTK0505/src/scripts/srun.sh` with the following content:
+There is a script called `srun.sh` located at `/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/src/scripts/srun.sh` with the following content:
 ```
 #!/usr/bin/env bash
 
@@ -98,7 +98,7 @@ srun --account acf-utk0011 \
 
 To run the script from within your 01_tour directory:
 ```
-cp /lustre/isaac24/proj/UTK0505/src/scripts/srun.sh .
+cp /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/src/scripts/srun.sh .
 bash srun.sh
 ```
 
