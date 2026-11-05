@@ -32,7 +32,7 @@ cd ..
 
 
 Load STAR module:
-```
+```bash
 bash /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/src/scripts/srun.sh # optional, if resources haven't been requested
 module load star/2.7.6a
 ```
